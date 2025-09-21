@@ -1,0 +1,5 @@
+{
+  "name": "Vinyl Player",
+  "description": "An aesthetically minimal music player designed to look and feel like a modern vinyl record player. Enjoy your favorite tracks with a soothing, rotating visualizer.",
+  "requestFramePermissions": []
+}
